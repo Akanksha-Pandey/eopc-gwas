@@ -1,0 +1,10 @@
+GERMLINE GENETIC RISK FACTORS FOR EARLY-ONSET PANCREATIC CANCER
+ON CHROMOSOME 18: A CANDIDATE-REGION ASSOCIATION STUDY
+
+Background: A CRISPR/Cas9 functional screen in primary pancreatic ductal cells identified candidate loci on chromosome 18 potentially linked to early-onset pancreatic cancer (EOPC). Given the functional evidence at this region, we hypothesized that germline variants at these loci may associate with EOPC risk.
+
+Methods: We performed a case-control association study of 3,364 candidate variants in 473 EOPC patients (diagnosed <50 years) and 891 cancer-free controls. After quality control filtering for call rate, MAF, and HWE in controls, 1,491 variants were tested using Firth-penalized logistic regression adjusting for age, sex, BMI, and five ancestry PCs (lambda=1.004).
+
+Results: Three variants reached Bonferroni significance. The lead signal at chr18:26,157,915 (C>T) mapped to PSMA8 (OR=2.61, p=9.28e-12) and was robust across model specifications. A secondary signal mapped to EPG5, an autophagy regulator (OR=1.52, p=4.99e-6). Known chr18 pancreatic cancer loci (SMAD4, SMAD7) showed at most nominal significance.
+
+Conclusions: The convergence of CRISPR functional evidence and germline association statistics at PSMA8 and EPG5 implicates protein homeostasis pathways in EOPC susceptibility, warranting replication and functional follow-up.

@@ -1,0 +1,17 @@
+name: eopc-gwas
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python>=3.8
+  - plink2
+  - pysam
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - jupyter
+  - pip

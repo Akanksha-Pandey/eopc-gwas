@@ -1,0 +1,31 @@
+# Data (not distributed with repo)
+data/*.vcf.gz
+data/*.tsv.gz
+data/*.vcf
+data/*.tsv
+data/*.bed
+data/*.bim
+data/*.fam
+
+# Intermediate PLINK files
+intermediate/
+
+# Logs
+logs/
+
+# PDF exports
+pdf/
+Analysis_Report.pdf
+
+# OS files
+.DS_Store
+.Rproj.user/
+*.Rproj
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environment
+.env
